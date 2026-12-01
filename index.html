@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading List</title>
+<style>
+body{font-family:Arial;background:#fff7ed;padding:30px}
+main{max-width:500px;margin:auto;background:white;padding:25px;border-radius:12px}
+input{padding:12px;width:100%;box-sizing:border-box;margin:8px 0}
+button{padding:10px;background:#ea580c;color:white;border:0;cursor:pointer}
+li{padding:12px;background:#ffedd5;margin:10px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>My Reading List</h1>
+<input id="title" placeholder="Book title">
+<input id="author" placeholder="Author name">
+<button onclick="add()">Add Book</button>
+<ul id="books"></ul>
+</main>
+<script>
+let data=JSON.parse(localStorage.getItem("readingList")||"[]");
+function render(){
+books.innerHTML="";
+data.forEach((b,i)=>{
+let li=document.createElement("li");
+li.textContent=b.title+" — "+b.author+" ";
+let btn=document.createElement("button");
+btn.textContent="Remove";
+btn.onclick=()=>{data.splice(i,1);save()};
+li.append(btn);books.append(li);
+});
+}
+function save(){
+localStorage.setItem("readingList",JSON.stringify(data));render();
+}
+function add(){
+let t=title.value.trim(),a=author.value.trim();
+if(!t||!a)return;
+data.push({title:t,author:a});
+title.value="";author.value="";save();
+}
+render();
+</script>
+</body>
+</html>
