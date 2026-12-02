@@ -1,1 +1,12 @@
-# reading-list
+# Reading List
+
+A simple application for organizing books to read.
+
+## Features
+- Add book titles
+- Remove books
+- Mark books as completed
+- Manage reading lists
+
+## Purpose
+To help users organize their reading activities.
