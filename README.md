@@ -12,3 +12,5 @@ A simple application for organizing books to read.
 To help users organize their reading activities.
 ## Usage
 Add books to your reading list and update their status as you progress.
+## Example
+Add a new book to your personal reading list.
