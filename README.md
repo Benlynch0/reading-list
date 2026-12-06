@@ -14,3 +14,6 @@ To help users organize their reading activities.
 Add books to your reading list and update their status as you progress.
 ## Example
 Add a new book to your personal reading list.
+## Key Benefits
+- Organized book collections
+- Easier reading progress tracking
