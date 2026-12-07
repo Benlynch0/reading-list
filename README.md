@@ -17,3 +17,5 @@ Add a new book to your personal reading list.
 ## Key Benefits
 - Organized book collections
 - Easier reading progress tracking
+## Future Improvements
+- Add book category filters.
