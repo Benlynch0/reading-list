@@ -19,3 +19,5 @@ Add a new book to your personal reading list.
 - Easier reading progress tracking
 ## Future Improvements
 - Add book category filters.
+## Usage Tips
+Keep your reading list updated regularly.
