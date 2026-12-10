@@ -21,3 +21,5 @@ Add a new book to your personal reading list.
 - Add book category filters.
 ## Usage Tips
 Keep your reading list updated regularly.
+## Testing Checklist
+- [ ] Check whether book entries can be added and removed.
